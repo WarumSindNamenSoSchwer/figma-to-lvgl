@@ -1,0 +1,32 @@
+{
+  "name": "figma-lvgl-plugin",
+  "version": "0.1.0",
+  "description": "Figma plugin that generates LVGL v9.2 C++ UI code from Figma frames",
+  "author": "Murat",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/WarumSindNamenSoSchwer/figma-to-lvgl.git"
+  },
+  "homepage": "https://github.com/WarumSindNamenSoSchwer/figma-to-lvgl",
+  "type": "module",
+  "scripts": {
+    "build": "node esbuild.config.mjs",
+    "watch": "node esbuild.config.mjs --watch",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "gen:symbols": "node scripts/genSymbols.mjs"
+  },
+  "devDependencies": {
+    "@figma/plugin-typings": "^1.100.0",
+    "@fortawesome/free-brands-svg-icons": "^7.2.0",
+    "@fortawesome/free-solid-svg-icons": "^6.7.2",
+    "esbuild": "^0.24.0",
+    "typescript": "^5.5.0",
+    "vitest": "^2.0.0"
+  },
+  "dependencies": {
+    "jszip": "^3.10.1"
+  }
+}

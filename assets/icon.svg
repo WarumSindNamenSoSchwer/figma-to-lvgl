@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <!-- Background -->
+  <rect width="128" height="128" rx="22" fill="#0d0d10"/>
+
+  <!-- F letter (blue) — vertical stem + top bar + mid bar -->
+  <path d="M16 28 L16 98 M16 28 L44 28 M16 62 L38 62"
+    stroke="#5b7cf4" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+
+  <!-- Arrow → -->
+  <path d="M52 63 L72 63 M66 56 L73 63 L66 70"
+    stroke="#4a5a80" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+
+  <!-- L letter (white) — vertical stem + bottom bar -->
+  <path d="M88 28 L88 98 L114 98"
+    stroke="#ffffff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</svg>

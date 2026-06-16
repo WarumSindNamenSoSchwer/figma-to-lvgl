@@ -1,0 +1,226 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="960" viewBox="0 0 1920 960">
+  <defs>
+    <pattern id="dots" width="48" height="48" patternUnits="userSpaceOnUse">
+      <circle cx="24" cy="24" r="1.2" fill="#ffffff" opacity="0.05"/>
+    </pattern>
+    <filter id="glow-blur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="80"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1920" height="960" fill="#0d0d10"/>
+  <rect width="1920" height="960" fill="url(#dots)"/>
+
+  <!-- Ambient glow -->
+  <ellipse cx="960" cy="480" rx="700" ry="350" fill="#5b7cf4" opacity="0.06" filter="url(#glow-blur)"/>
+
+  <!-- Top accent bar -->
+  <rect x="0" y="0" width="1920" height="4" fill="#5b7cf4"/>
+
+  <!-- ====== TITLE ====== -->
+  <text x="960" y="128"
+    text-anchor="middle"
+    font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
+    font-size="88" font-weight="800" letter-spacing="-2">
+    <tspan fill="#ffffff">Figma </tspan><tspan fill="#5b7cf4">→</tspan><tspan fill="#ffffff"> LVGL</tspan>
+  </text>
+
+  <!-- Tagline -->
+  <text x="960" y="178"
+    text-anchor="middle"
+    font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
+    font-size="26" fill="#5a6a80" letter-spacing="0.3">
+    Generate LVGL v9.2 C++ UI code from Figma frames. Embedded UI development, simplified.
+  </text>
+
+  <!-- ====== FEATURE PILLS ====== -->
+  <!-- Pill 1: Frame → C++ -->
+  <rect x="410" y="218" width="178" height="36" rx="18" fill="#5b7cf4" fill-opacity="0.1" stroke="#5b7cf4" stroke-opacity="0.35" stroke-width="1"/>
+  <text x="499" y="241" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" fill="#7a90c4">Frame → C++ Codegen</text>
+
+  <!-- Pill 2: Symbol Icons -->
+  <rect x="612" y="218" width="162" height="36" rx="18" fill="#5b7cf4" fill-opacity="0.1" stroke="#5b7cf4" stroke-opacity="0.35" stroke-width="1"/>
+  <text x="693" y="241" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" fill="#7a90c4">LVGL Symbol Icons</text>
+
+  <!-- Pill 3: Widget Override -->
+  <rect x="798" y="218" width="178" height="36" rx="18" fill="#5b7cf4" fill-opacity="0.1" stroke="#5b7cf4" stroke-opacity="0.35" stroke-width="1"/>
+  <text x="887" y="241" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" fill="#7a90c4">Widget Override</text>
+
+  <!-- Pill 4: ZIP Export -->
+  <rect x="1000" y="218" width="148" height="36" rx="18" fill="#5b7cf4" fill-opacity="0.1" stroke="#5b7cf4" stroke-opacity="0.35" stroke-width="1"/>
+  <text x="1074" y="241" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" fill="#7a90c4">ZIP Export</text>
+
+  <!-- Pill 5: LVGL v9.2 -->
+  <rect x="1172" y="218" width="140" height="36" rx="18" fill="#5b7cf4" fill-opacity="0.1" stroke="#5b7cf4" stroke-opacity="0.35" stroke-width="1"/>
+  <text x="1242" y="241" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" fill="#7a90c4">LVGL v9.2</text>
+
+  <!-- Pill 6: No Network -->
+  <rect x="1336" y="218" width="152" height="36" rx="18" fill="#5b7cf4" fill-opacity="0.1" stroke="#5b7cf4" stroke-opacity="0.35" stroke-width="1"/>
+  <text x="1412" y="241" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" fill="#7a90c4">No Network Access</text>
+
+  <!-- ====== LEFT PANEL — Figma wireframe ====== -->
+  <rect x="100" y="310" width="780" height="570" rx="14" fill="#111116" stroke="#222230" stroke-width="1.5"/>
+
+  <!-- Window chrome -->
+  <rect x="100" y="310" width="780" height="44" rx="14" fill="#181820"/>
+  <rect x="100" y="336" width="780" height="18" fill="#181820"/>
+  <circle cx="132" cy="332" r="7" fill="#ff5f57"/>
+  <circle cx="156" cy="332" r="7" fill="#ffbd2e"/>
+  <circle cx="180" cy="332" r="7" fill="#28c840"/>
+  <text x="490" y="337" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="13" fill="#3a4a60">Figma Design</text>
+
+  <!-- Frame selection box (Figma blue corners) -->
+  <rect x="160" y="390" width="640" height="440" fill="none" stroke="#5b7cf4" stroke-width="1.5"/>
+  <!-- Corner handles -->
+  <rect x="155" y="385" width="10" height="10" rx="2" fill="#5b7cf4"/>
+  <rect x="795" y="385" width="10" height="10" rx="2" fill="#5b7cf4"/>
+  <rect x="155" y="825" width="10" height="10" rx="2" fill="#5b7cf4"/>
+  <rect x="795" y="825" width="10" height="10" rx="2" fill="#5b7cf4"/>
+  <!-- Frame label -->
+  <text x="160" y="380" font-family="-apple-system, sans-serif" font-size="12" fill="#5b7cf4">MainScreen</text>
+
+  <!-- Header bar inside frame -->
+  <rect x="175" y="406" width="610" height="46" rx="4" fill="#1a1a26"/>
+  <text x="480" y="434" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="15" font-weight="600" fill="#e0e0f0">App Title</text>
+
+  <!-- Card row -->
+  <rect x="175" y="468" width="288" height="114" rx="8" fill="#1a1a26"/>
+  <rect x="191" y="482" width="120" height="9" rx="4" fill="#5b7cf4" fill-opacity="0.6"/>
+  <rect x="191" y="500" width="160" height="7" rx="3" fill="#252535"/>
+  <rect x="191" y="515" width="130" height="7" rx="3" fill="#252535"/>
+  <rect x="191" y="530" width="148" height="7" rx="3" fill="#252535"/>
+  <rect x="191" y="551" width="64" height="22" rx="6" fill="#5b7cf4"/>
+  <text x="223" y="566" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="11" fill="#ffffff">Action</text>
+
+  <rect x="497" y="468" width="288" height="114" rx="8" fill="#1a1a26"/>
+  <rect x="513" y="482" width="96" height="9" rx="4" fill="#7ccff0" fill-opacity="0.6"/>
+  <rect x="513" y="500" width="155" height="7" rx="3" fill="#252535"/>
+  <rect x="513" y="515" width="120" height="7" rx="3" fill="#252535"/>
+  <rect x="513" y="530" width="140" height="7" rx="3" fill="#252535"/>
+  <rect x="513" y="551" width="64" height="22" rx="6" fill="#7ccff0" fill-opacity="0.7"/>
+  <text x="545" y="566" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="11" fill="#0d0d10">Open</text>
+
+  <!-- List area -->
+  <rect x="175" y="598" width="610" height="114" rx="6" fill="#1a1a26"/>
+  <rect x="193" y="616" width="240" height="8" rx="3" fill="#252535"/>
+  <rect x="193" y="634" width="190" height="8" rx="3" fill="#252535"/>
+  <rect x="193" y="652" width="260" height="8" rx="3" fill="#252535"/>
+  <rect x="193" y="670" width="200" height="8" rx="3" fill="#252535"/>
+  <rect x="193" y="688" width="140" height="8" rx="3" fill="#252535"/>
+
+  <!-- Bottom buttons -->
+  <rect x="175" y="730" width="155" height="38" rx="8" fill="#5b7cf4"/>
+  <text x="252" y="754" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="14" font-weight="600" fill="#ffffff">Generate</text>
+
+  <rect x="350" y="730" width="100" height="38" rx="8" fill="#1a1a26" stroke="#2a2a40" stroke-width="1"/>
+  <text x="400" y="754" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="13" fill="#6a7a90">Cancel</text>
+
+  <!-- Icon symbol example -->
+  <text x="690" y="758" font-family="-apple-system, sans-serif" font-size="13" fill="#4a5a70">LV_SYMBOL_OK</text>
+  <circle cx="672" cy="752" r="8" fill="none" stroke="#5b7cf4" stroke-opacity="0.5" stroke-width="1"/>
+
+  <!-- ====== CENTER ARROW ====== -->
+  <!-- Arrow shaft -->
+  <line x1="900" y1="596" x2="1010" y2="596" stroke="#5b7cf4" stroke-width="3" stroke-opacity="0.7"/>
+  <!-- Arrowhead -->
+  <path d="M994 580 L1012 596 L994 612" stroke="#5b7cf4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-opacity="0.7"/>
+  <!-- Generate label -->
+  <text x="955" y="634" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="13" fill="#5b7cf4" fill-opacity="0.7" letter-spacing="1">GENERATE</text>
+
+  <!-- ====== RIGHT PANEL — Code output ====== -->
+  <rect x="1040" y="310" width="780" height="570" rx="14" fill="#111116" stroke="#222230" stroke-width="1.5"/>
+
+  <!-- Window chrome -->
+  <rect x="1040" y="310" width="780" height="44" rx="14" fill="#181820"/>
+  <rect x="1040" y="336" width="780" height="18" fill="#181820"/>
+  <circle cx="1072" cy="332" r="7" fill="#ff5f57"/>
+  <circle cx="1096" cy="332" r="7" fill="#ffbd2e"/>
+  <circle cx="1120" cy="332" r="7" fill="#28c840"/>
+  <text x="1430" y="337" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="13" fill="#3a4a60">MainScreen.cpp</text>
+
+  <!-- Line number gutter -->
+  <rect x="1040" y="354" width="46" height="526" fill="#0e0e13"/>
+
+  <!-- Code content -->
+  <!-- Line numbers -->
+  <text font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="14" fill="#2a3a50" text-anchor="middle">
+    <tspan x="1063" y="390"> 1</tspan>
+    <tspan x="1063" dy="26"> 2</tspan>
+    <tspan x="1063" dy="26"> 3</tspan>
+    <tspan x="1063" dy="26"> 4</tspan>
+    <tspan x="1063" dy="26"> 5</tspan>
+    <tspan x="1063" dy="26"> 6</tspan>
+    <tspan x="1063" dy="26"> 7</tspan>
+    <tspan x="1063" dy="26"> 8</tspan>
+    <tspan x="1063" dy="26"> 9</tspan>
+    <tspan x="1063" dy="26">10</tspan>
+    <tspan x="1063" dy="26">11</tspan>
+    <tspan x="1063" dy="26">12</tspan>
+    <tspan x="1063" dy="26">13</tspan>
+    <tspan x="1063" dy="26">14</tspan>
+    <tspan x="1063" dy="26">15</tspan>
+    <tspan x="1063" dy="26">16</tspan>
+    <tspan x="1063" dy="26">17</tspan>
+  </text>
+
+  <!-- Code lines — syntax highlighted -->
+  <text x="1100" y="390" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="15" fill="#3a4a60">// Auto-generated · Figma → LVGL Plugin</text>
+
+  <text x="1100" y="416" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="15">
+    <tspan fill="#c77dff">#include </tspan><tspan fill="#f0c27a">"lvgl.h"</tspan>
+  </text>
+
+  <text x="1100" y="442" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="15">
+    <tspan fill="#c77dff">#include </tspan><tspan fill="#f0c27a">"MainScreen.h"</tspan>
+  </text>
+
+  <text x="1100" y="494" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="15">
+    <tspan fill="#c77dff">void </tspan><tspan fill="#7ccff0">MainScreen_create</tspan><tspan fill="#aaaacc">(lv_obj_t * parent) {</tspan>
+  </text>
+
+  <text x="1100" y="520" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="15">
+    <tspan fill="#aaaacc">    lv_obj_t * lbl = </tspan><tspan fill="#7ccff0">lv_label_create</tspan><tspan fill="#aaaacc">(parent);</tspan>
+  </text>
+
+  <text x="1100" y="546" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="15">
+    <tspan fill="#7ccff0">    lv_label_set_text</tspan><tspan fill="#aaaacc">(lbl, </tspan><tspan fill="#f0c27a">"App Title"</tspan><tspan fill="#aaaacc">);</tspan>
+  </text>
+
+  <text x="1100" y="572" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="15">
+    <tspan fill="#7ccff0">    lv_obj_set_pos</tspan><tspan fill="#aaaacc">(lbl, </tspan><tspan fill="#a8d8f0">10</tspan><tspan fill="#aaaacc">, </tspan><tspan fill="#a8d8f0">20</tspan><tspan fill="#aaaacc">);</tspan>
+  </text>
+
+  <text x="1100" y="624" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="15">
+    <tspan fill="#aaaacc">    lv_obj_t * btn = </tspan><tspan fill="#7ccff0">lv_btn_create</tspan><tspan fill="#aaaacc">(parent);</tspan>
+  </text>
+
+  <text x="1100" y="650" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="15">
+    <tspan fill="#7ccff0">    lv_obj_set_size</tspan><tspan fill="#aaaacc">(btn, </tspan><tspan fill="#a8d8f0">160</tspan><tspan fill="#aaaacc">, </tspan><tspan fill="#a8d8f0">40</tspan><tspan fill="#aaaacc">);</tspan>
+  </text>
+
+  <text x="1100" y="676" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="15">
+    <tspan fill="#7ccff0">    lv_obj_set_style_bg_color</tspan><tspan fill="#aaaacc">(</tspan>
+  </text>
+
+  <text x="1100" y="702" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="15">
+    <tspan fill="#aaaacc">        btn, </tspan><tspan fill="#7ccff0">lv_color_hex</tspan><tspan fill="#aaaacc">(</tspan><tspan fill="#a8d8f0">0x5B7CF4</tspan><tspan fill="#aaaacc">), </tspan><tspan fill="#a8d8f0">0</tspan><tspan fill="#aaaacc">);</tspan>
+  </text>
+
+  <text x="1100" y="754" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="15">
+    <tspan fill="#aaaacc">    lv_obj_t * icon = </tspan><tspan fill="#7ccff0">lv_label_create</tspan><tspan fill="#aaaacc">(parent);</tspan>
+  </text>
+
+  <text x="1100" y="780" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="15">
+    <tspan fill="#7ccff0">    lv_label_set_text</tspan><tspan fill="#aaaacc">(icon, </tspan><tspan fill="#5b7cf4">LV_SYMBOL_OK</tspan><tspan fill="#aaaacc">);</tspan>
+  </text>
+
+  <text x="1100" y="806" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="15" fill="#aaaacc">}</text>
+
+  <!-- ====== FOOTER ====== -->
+  <text x="960" y="926" text-anchor="middle"
+    font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif"
+    font-size="14" fill="#2a3a50">
+    MIT License · github.com/WarumSindNamenSoSchwer/figma-to-lvgl
+  </text>
+</svg>

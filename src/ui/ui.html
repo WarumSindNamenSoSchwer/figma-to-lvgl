@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Figma → LVGL</title>
+</head>
+<body>
+<div class="toolbar">
+  <span id="frameLabel" class="frame-label"></span>
+  <button id="generateBtn" class="btn btn-primary">Generate</button>
+</div>
+
+<nav class="tabs">
+  <button class="tab active" data-tab="preview">Preview</button>
+  <button class="tab" data-tab="icons">Icons</button>
+  <button class="tab" data-tab="override">Override</button>
+  <button class="tab" data-tab="warnings">Warn <span id="warnBadge" class="badge hidden">0</span></button>
+</nav>
+
+<!-- Preview Tab -->
+<div id="tab-preview" class="tab-pane active">
+  <div class="file-tree" id="fileTree"></div>
+  <pre class="code-view" id="codeView">Select frames and click Generate.</pre>
+  <div class="bottom-bar">
+    <div class="bottom-bar-actions">
+      <button id="copyBtn" class="btn btn-secondary" disabled>Copy</button>
+      <button id="downloadBtn" class="btn btn-primary" disabled>Download ZIP</button>
+    </div>
+    <span class="status" id="statusMsg"></span>
+  </div>
+</div>
+
+<!-- Icons Tab -->
+<div id="tab-icons" class="tab-pane">
+  <div class="icons-toolbar">
+    <input type="search" id="iconSearch" placeholder="Search icons…" autocomplete="off">
+  </div>
+  <div class="icon-grid-wrapper">
+    <div class="icon-grid" id="iconGrid"></div>
+  </div>
+</div>
+
+<!-- Override Tab -->
+<div id="tab-override" class="tab-pane">
+  <div class="override-panel">
+    <p class="hint" id="overrideHint">Select a node in Figma to override its widget type.</p>
+    <div class="node-info" id="nodeInfo" style="display:none">
+      <div class="node-name" id="overrideNodeName"></div>
+      <div class="field-row">
+        <label>Widget</label>
+        <select id="widgetSelect">
+          <option value="">auto-detect</option>
+          <option value="label">label</option>
+          <option value="image">image</option>
+          <option value="button">button</option>
+          <option value="line">line</option>
+          <option value="obj">obj (plain rect)</option>
+          <option value="container">container</option>
+        </select>
+      </div>
+      <div class="btn-row">
+        <button id="applyOverrideBtn" class="btn btn-primary">Apply</button>
+        <button id="clearOverrideBtn" class="btn btn-secondary">Clear</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Warnings Tab -->
+<div id="tab-warnings" class="tab-pane">
+  <div class="warnings-panel" id="warningsPanel">
+    <p class="no-warnings">No warnings.</p>
+  </div>
+</div>
+</body>
+</html>
