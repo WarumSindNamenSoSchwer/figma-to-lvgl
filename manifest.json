@@ -1,11 +1,12 @@
 {
   "name": "Figma → LVGL",
-  "id": "figma-lvgl-mcs-plugin",
+  "id": "1648866005485834011",
   "api": "1.0.0",
   "main": "dist/code.js",
   "ui": "dist/ui.html",
   "editorType": ["figma"],
   "networkAccess": {
     "allowedDomains": ["none"]
-  }
+  },
+  "documentAccess": "dynamic-page"
 }
